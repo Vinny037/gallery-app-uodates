@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "f58007105a1fb4a8abbad69042c421b8109a58996e338686d5b10a6e3968e85a",
-  "notes": "The in-app updater is now wired to your GitHub repo, so future updates will arrive right in the app: tap Check for updates in the Updates screen."
+  "sha256": "d9ae6b411d0430c5cc07ca1caef47728a5561b48db168da179b05bcb63096427",
+  "notes": "The app is now called Furlection. Same gallery, same art stored only on your phone \u2014 just a new name."
 }
