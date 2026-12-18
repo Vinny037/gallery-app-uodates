@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "1874d0f91d59a318bcc3adc43f0319522b5c9e6d60ba812f3f78656f91c96196",
-  "notes": "New in 1.6: the Open Discord server button now points to the permanent server invite, so the link will not expire. Long-press the button if you ever need to change it."
+  "sha256": "1786a8d68754cdf73124fe752f6f085f7bc36cbfeac90f0362be956cd3ed6702",
+  "notes": "New in 1.7: update checks now bypass caching, so new versions show up right away instead of the app saying you're up to date for a few minutes after an update is published. This version also includes the pink retro redesign and the permanent Discord server link."
 }
