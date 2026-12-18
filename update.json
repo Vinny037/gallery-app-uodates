@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "1786a8d68754cdf73124fe752f6f085f7bc36cbfeac90f0362be956cd3ed6702",
-  "notes": "New in 1.7: update checks now bypass caching, so new versions show up right away instead of the app saying you're up to date for a few minutes after an update is published. This version also includes the pink retro redesign and the permanent Discord server link."
+  "sha256": "36baa49d3f681a8aeec6f48df19153c10d2233411843fe31b6a1cd725be5ca2f",
+  "notes": "New in 1.8: a gentle backup reminder — a dark pink box with a wiggling bell 🔔 appears on the home screen when your gallery has never been backed up or has changes since your last export, with an Export backup button and a Later snooze (7 days, or until your next change). The Backup screen now shows your last export date and whether changes are unexported."
 }
