@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "909ce39b26094b50fe935e14b3755b6e2a3454828b85e32f7ecfe0ca832b6334",
-  "notes": "New in 1.5: a pink retro redesign — Furlection now appears up top in a bubbly retro font, white with a darker-pink outline, over a light-pink background, with matching fonts and buttons throughout. Also, long-press the Open Discord server button to edit its link if the invite ever expires."
+  "sha256": "1874d0f91d59a318bcc3adc43f0319522b5c9e6d60ba812f3f78656f91c96196",
+  "notes": "New in 1.6: the Open Discord server button now points to the permanent server invite, so the link will not expire. Long-press the button if you ever need to change it."
 }
