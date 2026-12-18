@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "db874b409ac292ff41b8574427f0ff66528650593fcb48ba8d9aaabe1bb4fd3c",
-  "notes": "New in 1.4: adding a piece now starts with a character selection pop-up — Avox 🐑, Cherri 🐰, Georgie 🐺, Commission characters 🖌️, or Multiple — so your art is categorized as you add it. You can change a piece's character from the same pop-up when editing."
+  "sha256": "909ce39b26094b50fe935e14b3755b6e2a3454828b85e32f7ecfe0ca832b6334",
+  "notes": "New in 1.5: a pink retro redesign — Furlection now appears up top in a bubbly retro font, white with a darker-pink outline, over a light-pink background, with matching fonts and buttons throughout. Also, long-press the Open Discord server button to edit its link if the invite ever expires."
 }
