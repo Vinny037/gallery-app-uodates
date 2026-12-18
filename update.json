@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
+  "sha256": "f58007105a1fb4a8abbad69042c421b8109a58996e338686d5b10a6e3968e85a",
+  "notes": "The in-app updater is now wired to your GitHub repo, so future updates will arrive right in the app: tap Check for updates in the Updates screen."
+}
