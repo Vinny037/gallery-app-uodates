@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
+  "versionCode": 16,
+  "versionName": "1.15",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "2bfda573dea33f4f4cc6af5aa0a5885d44049e03beea6c1e89f716521ede7f61",
-  "notes": "New in 1.14: the character filter chips on the home screen are smaller and more compact, so the scrollable row takes up less space while keeping labels, counts, and emoji readable."
+  "sha256": "d0b8c590e08567488618b4211077b08f619c9b2a80b88d6d3e9d264bff3c9ff7",
+  "notes": "New in 1.15: Furlection is now a share target — in Photos, select one or more images, tap Share, and choose “Add to Furlection” to add them to your gallery. Shared images are copied at original quality, the character pop-up comes first, and multiple images step through the add form one at a time with an “Image N of M” indicator, skip, and cancel-remaining options."
 }
