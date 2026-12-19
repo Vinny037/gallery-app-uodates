@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "36baa49d3f681a8aeec6f48df19153c10d2233411843fe31b6a1cd725be5ca2f",
-  "notes": "New in 1.8: a gentle backup reminder — a dark pink box with a wiggling bell 🔔 appears on the home screen when your gallery has never been backed up or has changes since your last export, with an Export backup button and a Later snooze (7 days, or until your next change). The Backup screen now shows your last export date and whether changes are unexported."
+  "sha256": "352dcfa729c72d74dea1cae34780d372bccbc0039b8cd6872588097ce0f0e6c2",
+  "notes": "New in 1.9: an \"Other\" option in the character pop-up, and a cute tan-and-cream sheep sitting at the bottom of the home screen with its tail lightly wagging. 🐑"
 }
