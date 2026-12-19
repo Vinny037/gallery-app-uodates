@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
+  "versionCode": 20,
+  "versionName": "1.19",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "5a6bc6983db730fb74b47d72df1b47207dcf49e7f2254b635c0c2c5448905bb8",
-  "notes": "New in 1.18: fixed the backup-reminder bell 🔔 rendering behind the Backup button — the little ringing bell now sits on the top layer, overlapping the button's corner, fully visible whenever a backup is due. Also, the pink band at the bottom of the home screen is gone: the rotating sheep/bunny/wolf sticker now floats over the gallery at the bottom-left, and the gallery extends all the way down to the Discord button 🐑🐰🐺."
+  "sha256": "1e2f6c69bedfa910289455881918d28bb3d3f750f8818821afc244a84aa36d44",
+  "notes": "New in 1.19: fixed gallery images overlapping the menu options at the top and bottom of the home screen while scrolling — scrolling art now stays strictly inside the gallery area and slides cleanly under the top controls and above the Discord button, never drawing over them. The floating sheep/bunny/wolf sticker and the ringing backup bell on the Backup button still sit on top as before 🐑🐰🐺🔔."
 }
