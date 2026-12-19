@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
+  "versionCode": 15,
+  "versionName": "1.14",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "36b1f6fdf8d75a5a05bc88fe36fb214a7cb9de091fc7c5db8ebdf5f4cf53f2eb",
-  "notes": "New in 1.13: update checks now go through the GitHub API, so new versions show up immediately instead of GitHub's cached file saying you're up to date. This version also includes everything from 1.12: save images back to your phone at original quality — “Save to phone” in a piece’s detail view and “Save all images to phone” on the Backup screen copy the stored files byte-for-byte to Pictures/Furlection, with no recompression or resizing (link-and-notes pieces are skipped) — and character filter chips on the home screen (All, Avox 🐑, Cherri 🐰, Georgie 🐺, Commission characters 🖌️, Multiple, Other, with counts)."
+  "sha256": "2bfda573dea33f4f4cc6af5aa0a5885d44049e03beea6c1e89f716521ede7f61",
+  "notes": "New in 1.14: the character filter chips on the home screen are smaller and more compact, so the scrollable row takes up less space while keeping labels, counts, and emoji readable."
 }
