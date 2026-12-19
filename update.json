@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
+  "versionCode": 13,
+  "versionName": "1.12",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "9a7ae27160968772d58cfa7175594602e85162f7dd67785d68cf08395e08c2b3",
-  "notes": "New in 1.11: the home-screen sheep is now the illustrated tan-and-cream sheep sticker in the bottom-left corner 🐑, gently rocking. Also new: custom dates — set the date each piece was made or received in the add/edit form (new pieces default to today, and you can clear it to use the added date). Sorting by date uses the custom date, so older art added later lands in its correct place; dates show on the gallery cards and detail view and are carried in backups."
+  "sha256": "2da2d76a15d4bcc231d362ac5cc8b703872dead738aaca63cf3deabacb523285",
+  "notes": "New in 1.12: save images back to your phone at original quality — “Save to phone” in a piece’s detail view and “Save all images to phone” on the Backup screen copy the stored files byte-for-byte to Pictures/Furlection, with no recompression or resizing (link-and-notes pieces are skipped). Also new: character filter chips on the home screen — tap All, Avox 🐑, Cherri 🐰, Georgie 🐺, Commission characters 🖌️, Multiple or Other to filter your gallery, with counts on each chip."
 }
