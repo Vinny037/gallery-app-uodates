@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15",
+  "versionCode": 17,
+  "versionName": "1.16",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "d0b8c590e08567488618b4211077b08f619c9b2a80b88d6d3e9d264bff3c9ff7",
-  "notes": "New in 1.15: Furlection is now a share target — in Photos, select one or more images, tap Share, and choose “Add to Furlection” to add them to your gallery. Shared images are copied at original quality, the character pop-up comes first, and multiple images step through the add form one at a time with an “Image N of M” indicator, skip, and cancel-remaining options."
+  "sha256": "554291b90ec3f2123f6692864462bba7d4c79701cf07ec03ad800a7c630eb8eb",
+  "notes": "New in 1.16: the home-screen decal now rotates — a sheep, a bunny, and a wolf take turns greeting you in the bottom-left corner, swapping to the next character every time you open the app 🐑🐰🐺. Also, the backup reminder is now small: instead of the big dark-pink box, a little ringing bell 🔔 sits on the corner of the Backup button whenever a backup is due, and stays there until you export."
 }
