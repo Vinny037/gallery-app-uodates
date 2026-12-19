@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.10",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "352dcfa729c72d74dea1cae34780d372bccbc0039b8cd6872588097ce0f0e6c2",
-  "notes": "New in 1.9: an \"Other\" option in the character pop-up, and a cute tan-and-cream sheep sitting at the bottom of the home screen with its tail lightly wagging. 🐑"
+  "sha256": "e8991af5a1f14d0a6967af7de51c7c9647485d8850a0745d8219ff172d262483",
+  "notes": "New in 1.10: the sheep moved to the bottom-left corner and was redrawn in a smoother cartoon style with a proper wagging tail 🐑, and the home-screen subtitle now reads \"Your art, organized and protected.\""
 }
