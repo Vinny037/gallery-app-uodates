@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.19",
+  "versionCode": 21,
+  "versionName": "1.20",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "1e2f6c69bedfa910289455881918d28bb3d3f750f8818821afc244a84aa36d44",
-  "notes": "New in 1.19: fixed gallery images overlapping the menu options at the top and bottom of the home screen while scrolling — scrolling art now stays strictly inside the gallery area and slides cleanly under the top controls and above the Discord button, never drawing over them. The floating sheep/bunny/wolf sticker and the ringing backup bell on the Backup button still sit on top as before 🐑🐰🐺🔔."
+  "sha256": "09dfa72d18c2cadb2d46b59e8572bbcf2b31767a70e82d686023bd2e648f71e1",
+  "notes": "New in 1.20: import a backup from a link 🔗. Export a backup .zip, upload it somewhere you control (your Discord server, Google Drive), copy the link, and paste it into the new Import from link section in Backup & restore — Furlection downloads it over HTTPS and imports it with the same checks and Merge/Replace choice as file import. Furlection never uploads your backup anywhere; anyone with the link can download it, so keep it somewhere private."
 }
