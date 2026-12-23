@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.20",
+  "versionCode": 22,
+  "versionName": "1.21",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "09dfa72d18c2cadb2d46b59e8572bbcf2b31767a70e82d686023bd2e648f71e1",
-  "notes": "New in 1.20: import a backup from a link 🔗. Export a backup .zip, upload it somewhere you control (your Discord server, Google Drive), copy the link, and paste it into the new Import from link section in Backup & restore — Furlection downloads it over HTTPS and imports it with the same checks and Merge/Replace choice as file import. Furlection never uploads your backup anywhere; anyone with the link can download it, so keep it somewhere private."
+  "sha256": "be616a0df8b68bd6bf47979525ca497240387c6d7d7da348531bf67d27d4ef5c",
+  "notes": "New in 1.21: Furlection is now one consistent tab/task — opening the app, tapping its icon, or sharing images in reuses the same single task instead of stacking duplicate cards in Recents like separate apps. You may need to swipe away old duplicate Recents cards once after updating. The rotating sheep/bunny/wolf greeter still swaps to the next character each time you open the app 🐑🐰🐺."
 }
