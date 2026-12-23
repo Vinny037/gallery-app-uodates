@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.23",
+  "versionCode": 25,
+  "versionName": "1.24",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "c0f9925cc5a13f9e6f60190759ccf8898e6776b45f3c40cb705bc273531a4d31",
-  "notes": "New in 1.23: long artwork names now shrink to fit in full on the home screen instead of being cut off 🖼️. Card titles scale down from their normal size (to a readable minimum, then wrap to a second line for extremely long names) so you can always see the whole title in the gallery grid."
+  "sha256": "2e027a552c53dbebf2991b43cedd5234ec7f05bcd7daa8d85e4e55b5d3ae577b",
+  "notes": "New in 1.24: fixed a crash when switching from “Creation date unknown” to picking an actual date 📅. Tapping the date field while unknown is selected now opens the date picker safely (starting from the added date), and choosing a date replaces the unknown state."
 }
