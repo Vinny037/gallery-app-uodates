@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.22",
+  "versionCode": 24,
+  "versionName": "1.23",
   "apkUrl": "https://raw.githubusercontent.com/Vinny037/gallery-app-uodates/main/gallery-app.apk.b64",
-  "sha256": "c640172d59d60f70854d47fbebcf8d5c8f2f28b8232b6bafd783401acb3660f4",
-  "notes": "New in 1.22: you can now mark a piece's creation date as unknown 📅. In the add/edit form, choose “Creation date unknown” instead of a date (separate from Clear, which uses the added date); unknown-date pieces always sort to the bottom when artworks are ordered by date, show “Date unknown” on their card, and are carried in backups."
+  "sha256": "c0f9925cc5a13f9e6f60190759ccf8898e6776b45f3c40cb705bc273531a4d31",
+  "notes": "New in 1.23: long artwork names now shrink to fit in full on the home screen instead of being cut off 🖼️. Card titles scale down from their normal size (to a readable minimum, then wrap to a second line for extremely long names) so you can always see the whole title in the gallery grid."
 }
